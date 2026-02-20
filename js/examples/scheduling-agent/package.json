@@ -10,9 +10,9 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@ai-sdk/openai": "^0.0.36",
-    "ai": "^3.2.24",
-    "composio-core": "0.5.3",
+    "@ai-sdk/openai": "^3.0.30",
+    "ai": "^6.0.94",
+    "composio-core": "0.5.39",
     "dotenv": "^16.4.5",
     "zod": "^3.23.8"
   }
