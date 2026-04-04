@@ -8,9 +8,9 @@
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20230419.0",
-    "miniflare": "^3.20240821.0",
+    "miniflare": "^4.20260401.0",
     "typescript": "^5.0.4",
-    "wrangler": "^3.0.0"
+    "wrangler": "^4.80.0"
   },
   "dependencies": {
     "composio-core": "0.1.8",
